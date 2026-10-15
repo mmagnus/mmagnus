@@ -4,7 +4,7 @@
 
 I'm trying to understand the evolution and role of RNA and RNPs in biological systems using computational methods (machine learning, molecular dynamics, structure prediction) and experimental (yeast genetics) and codify this knowledge into predictive computational models that can be applied for future RNA therapeutics.
 
-https://mmagnus.github.io 
+https://magnus-lab.org
 
 Key papers: 
 
